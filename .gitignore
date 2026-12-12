@@ -1,0 +1,15 @@
+# Entorno virtual
+.venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# Variables de entorno y credenciales
+.env
+
+# Configuración local de VS Code
+.vscode/
+
+# Base de datos local SQLite
+db.sqlite3
