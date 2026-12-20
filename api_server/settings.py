@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'rest_framework',
     'api_view_users',
+    'api_view_spotify',
 ]
 
 MIDDLEWARE = [
