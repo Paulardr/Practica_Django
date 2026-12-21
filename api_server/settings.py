@@ -40,6 +40,8 @@ INSTALLED_APPS = [
     'rest_framework',
     'api_view_users',
     'api_view_spotify',
+    'api_view_preferences',
+    'api_view_favorite_artists'
 ]
 
 MIDDLEWARE = [
