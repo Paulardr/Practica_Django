@@ -46,6 +46,7 @@ INSTALLED_APPS = [
     'api_view_preferences',
     'api_view_favorite_artists',
     "api_view_playlists",
+    'api_view_statistics',    
 ]
 
 MIDDLEWARE = [
