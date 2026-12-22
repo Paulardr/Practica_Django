@@ -13,3 +13,6 @@ __pycache__/
 
 # Base de datos local SQLite
 db.sqlite3
+
+# datos de aplicacion
+datos_sqlite.json
