@@ -23,5 +23,6 @@ urlpatterns = [
     path("api-spotify-view/", include("api_view_spotify.urls")),
     path("api-preferences-view/", include("api_view_preferences.urls")),
     path("api-favorite-artists-view/", include("api_view_favorite_artists.urls")),
-    path("api-playlists-view/", include("api_view_playlists.urls")),    
+    path("api-playlists-view/", include("api_view_playlists.urls")),
+    path("api-statistics-view/", include("api_view_statistics.urls")),    
 ]
