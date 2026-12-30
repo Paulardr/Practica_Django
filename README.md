@@ -191,6 +191,32 @@ Para la comprobación del funcionamiento de la API REST se utiliza Postman, real
 
 Las peticiones que requieren un cuerpo deben utilizar el formato JSON y la cabecera `Content-Type: application/json`.
 
+## Pruebas automatizadas
+
+El proyecto incluye 26 pruebas automatizadas implementadas mediante `APITestCase` de Django REST Framework en las siguientes aplicaciones:
+
+| Aplicación | Número de pruebas |
+|---|---:|
+| Usuarios | 7 |
+| Preferencias musicales | 6 |
+| Artistas favoritos | 4 |
+| Playlists | 9 |
+| **Total** | **26** |
+
+Las pruebas permiten verificar las principales operaciones de la API, las validaciones, las restricciones de duplicidad y la eliminación en cascada de registros.
+
+Para las pruebas que requieren la consulta de información a Spotify, se ha utilizado `unittest.mock` para simular las respuestas de la API externa.
+
+Para ejecutar todas las pruebas, utilizar el siguiente comando desde el directorio raíz del proyecto, con el entorno virtual activado y el servidor MySQL en funcionamiento:
+
+```bash
+python manage.py test --verbosity 2
+```
+
+Django crea una base de datos temporal para la ejecución de las pruebas, evitando modificar los datos originales de la aplicación. Esta base de datos se elimina automáticamente al finalizar el proceso.
+
+No es necesario iniciar el servidor de Django para ejecutar las pruebas.
+
 ## Autora
 
 Paula Rey.
